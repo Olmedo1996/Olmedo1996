@@ -65,15 +65,6 @@ I like understanding **why** something should be built before deciding **how** t
 
 ---
 
-## Let's connect
-
-If you're interested in software engineering, architecture, or AI products, feel free to connect.
-
-**LinkedIn:** https://linkedin.com/in/diego-olmedo-gimenez
-**GitHub:** https://github.com/Olmedo1996
-
----
-
 <p align="center">
   <sub>Building software from Paraguay 🇵🇾</sub>
 </p>
